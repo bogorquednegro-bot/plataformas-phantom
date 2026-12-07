@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Phantom · Streaming y entretenimiento</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i><canvas id="fx"></canvas></div>
+<div class="w">
+  <nav>
+    <a class="brand" href="#top"><i aria-hidden="true">👻</i>Phantom</a>
+    <a class="btn sec" id="navwa" href="#" target="_blank" rel="noopener">Escríbenos</a>
+  </nav>
+
+  <header class="hero" id="top">
+    <h1>Tus plataformas favoritas, <span class="grad">en un solo lugar.</span></h1>
+    <p>Series, películas, música, anime y deportes. Elige tu plataforma, escríbenos por WhatsApp y recibe tu acceso al instante.</p>
+    <div class="cta">
+      <a class="btn pri" id="herowa" href="#" target="_blank" rel="noopener">Comprar por WhatsApp</a>
+      <a class="btn sec" href="#catalogo">Ver catálogo</a>
+    </div>
+    <ul class="trust">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Compra segura</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Entrega inmediata</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v-2a8 8 0 0116 0v2"/><rect x="3" y="14" width="4" height="6" rx="1"/><rect x="17" y="14" width="4" height="6" rx="1"/></svg>Soporte personalizado</li>
+    </ul>
+  </header>
+
+  <section id="catalogo">
+    <h2>Catálogo</h2>
+    <p class="lead">Precios en pesos mexicanos. Toca una plataforma para pedirla.</p>
+    <div class="chips" id="chips" role="group" aria-label="Filtrar por categoría"></div>
+    <div class="grid" id="grid"></div>
+    <a class="feat" id="nba" href="#" target="_blank" rel="noopener">
+      <div><h3>NBA</h3><p>Todos los partidos, 3 meses de acceso.</p></div>
+      <div class="pr"><strong>$179</strong><small>3 meses</small></div>
+    </a>
+  </section>
+
+  <section>
+    <h2>Cómo comprar</h2>
+    <p class="lead">Sin registros ni formularios.</p>
+    <ol class="steps">
+      <li><b>Elige tu plataforma</b><span>Toca la que quieras en el catálogo.</span></li>
+      <li><b>Escríbenos por WhatsApp</b><span>Se abre el chat con el mensaje ya escrito.</span></li>
+      <li><b>Recibe tu acceso</b><span>Pagas y te entregamos tu cuenta al momento.</span></li>
+    </ol>
+  </section>
+
+  <footer>
+    <span>© Phantom · Solo ventas</span>
+    <span>WhatsApp +52 669 265 9262</span>
+  </footer>
+</div>
+
+<a class="fab" id="fab" href="#" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp para comprar">
+  <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C9.4 3 4 8.38 4 15.02c0 2.12.55 4.18 1.6 6L4 29l8.17-1.57a12 12 0 0 0 3.87.64C22.68 28.07 28 22.68 28 16.04 28 9.4 22.68 3 16.04 3Zm0 21.9c-1.2 0-2.38-.2-3.5-.6l-.5-.17-4.85.93.96-4.7-.2-.5a9.8 9.8 0 0 1-1.5-5.2c0-5.5 4.5-9.9 10-9.9s9.9 4.4 9.9 9.9-4.4 10.24-9.9 10.24Zm5.5-7.4c-.3-.15-1.8-.9-2.08-1-.28-.1-.48-.15-.68.15-.2.3-.78 1-.95 1.2-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.4-1.5-.9-.8-1.5-1.8-1.67-2.1-.18-.3-.02-.46.13-.6.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.65-.93-2.25-.25-.6-.5-.5-.68-.5h-.58c-.2 0-.53.08-.8.38-.28.3-1.05 1.03-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.1 3.2 5.1 4.5.7.3 1.27.5 1.7.63.72.23 1.37.2 1.88.12.58-.08 1.8-.74 2.05-1.45.25-.7.25-1.3.18-1.43-.08-.13-.28-.2-.58-.35Z"/></svg>
+  <span>Comprar por WhatsApp</span>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
